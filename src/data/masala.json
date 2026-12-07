@@ -1,0 +1,116 @@
+[
+  {
+    "id": "muniyamma-masala",
+    "tamilName": "முனியம்மா மீன் மசாலா",
+    "englishName": "Muniyamma Meen Masala",
+    "brand": "Muniyamma",
+    "unit": "100 g",
+    "price": 60,
+    "tint": "#7a1f2b",
+    "image": "/masala/muniyamma-masala.webp",
+    "photo": true,
+    "badge": "Marina special"
+  },
+  {
+    "id": "sea-salt",
+    "tamilName": "மேரி கடல் உப்பு",
+    "englishName": "Mary Authentic Sea Salt",
+    "brand": "Mary",
+    "unit": "100 g",
+    "price": 100,
+    "tint": "#4a2a1a",
+    "image": "/masala/sea-salt.webp",
+    "badge": "Marina special"
+  },
+  {
+    "id": "aachi-fish-fry",
+    "tamilName": "ஆச்சி மீன் வறுவல் மசாலா",
+    "englishName": "Aachi Fish Fry Masala",
+    "brand": "Aachi",
+    "unit": "50 g pack",
+    "price": 35,
+    "tint": "#7a1f2b",
+    "image": "/masala/aachi-fish-fry.webp"
+  },
+  {
+    "id": "aachi-fish-curry",
+    "tamilName": "ஆச்சி மீன் குழம்பு மசாலா",
+    "englishName": "Aachi Fish Curry Masala",
+    "brand": "Aachi",
+    "unit": "100 g pack",
+    "price": 65,
+    "tint": "#8a3b1a",
+    "image": "/masala/aachi-fish-curry.webp"
+  },
+  {
+    "id": "ginger-garlic",
+    "tamilName": "ஆச்சி இஞ்சி பூண்டு விழுது",
+    "englishName": "Aachi Ginger Garlic Paste",
+    "brand": "Aachi",
+    "unit": "1 pouch",
+    "price": 45,
+    "tint": "#4a2a1a",
+    "image": "/masala/ginger-garlic.webp"
+  },
+  {
+    "id": "turmeric",
+    "tamilName": "ஆச்சி மஞ்சள் தூள்",
+    "englishName": "Aachi Turmeric Powder",
+    "brand": "Aachi",
+    "unit": "100 g pack",
+    "price": 30,
+    "tint": "#7a5a10",
+    "image": "/masala/turmeric.webp"
+  },
+  {
+    "id": "curry-leaves",
+    "tamilName": "கறிவேப்பிலை",
+    "englishName": "Fresh curry leaves",
+    "brand": "",
+    "unit": "1 bunch",
+    "price": 10,
+    "tint": "#1b4d36",
+    "image": "/masala/curry-leaves.webp"
+  },
+  {
+    "id": "red-chilli",
+    "tamilName": "காய்ந்த மிளகாய்",
+    "englishName": "Dried red chilli",
+    "brand": "",
+    "unit": "100 g",
+    "price": 35,
+    "tint": "#5e1c2a",
+    "image": "/masala/red-chilli.webp"
+  },
+  {
+    "id": "shallots",
+    "tamilName": "சின்ன வெங்காயம்",
+    "englishName": "Shallots (small onions)",
+    "brand": "",
+    "unit": "250 g",
+    "price": 40,
+    "tint": "#4a2350",
+    "image": "/masala/shallots.webp"
+  },
+  {
+    "id": "lime",
+    "tamilName": "எலுமிச்சை",
+    "englishName": "Lime",
+    "brand": "",
+    "unit": "4 pieces",
+    "price": 20,
+    "tint": "#2a4a1b",
+    "image": "/masala/lime.webp"
+  },
+  {
+    "id": "tamarind",
+    "tamilName": "புளி",
+    "englishName": "Tamarind",
+    "brand": "",
+    "unit": "100 g",
+    "price": 30,
+    "tint": "#4a2a1a",
+    "image": "/masala/tamarind.webp",
+    "photo": true
+  }
+]

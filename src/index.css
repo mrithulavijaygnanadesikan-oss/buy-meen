@@ -1,0 +1,109 @@
+@import '@fontsource/catamaran/400.css';
+@import '@fontsource/catamaran/600.css';
+@import '@fontsource/catamaran/800.css';
+@import '@fontsource/noto-serif-tamil/500.css';
+@import '@fontsource/noto-serif-tamil/700.css';
+@import 'tailwindcss';
+
+@theme {
+  --color-indigo: #1b2350;
+  --color-indigo-deep: #10163a;
+  --color-turmeric: #e8a317;
+  --color-kumkum: #c8372d;
+  --color-paper: #f6efe0;
+  --color-ink: #0e1230;
+
+  --font-display: 'Noto Serif Tamil', 'Catamaran', serif;
+  --font-sans: 'Catamaran', system-ui, sans-serif;
+}
+
+html {
+  background: #0e1230;
+  color: var(--color-paper);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+
+:focus-visible {
+  outline: 3px solid var(--color-turmeric);
+  outline-offset: 3px;
+}
+
+/* ---- story stage: scenes stacked, each slides up over the last ---- */
+.story { position: relative; height: 100vh; height: 100svh; overflow: hidden; background: #10163a; }
+.scene { position: absolute; inset: 0; overflow: hidden; will-change: transform; }
+.story-static .scene { position: relative; height: 100svh; }
+
+/* ---- market hotspots ---- */
+.hotspot {
+  position: absolute;
+  z-index: 10;
+  width: 44px;
+  height: 44px;
+  transform: translate(-50%, -50%);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+.hotspot-dot {
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: var(--color-turmeric);
+  border: 3px solid #10163a;
+  box-shadow: 0 0 0 2px var(--color-turmeric);
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.hotspot-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 999px;
+  border: 2px solid var(--color-turmeric);
+  animation: hotspot-pulse 2.4s ease-out infinite;
+}
+.hotspot-label {
+  position: absolute;
+  top: calc(100% - 2px);
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  background: #10163a;
+  color: var(--color-paper);
+  padding: 0.2rem 0.65rem;
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  font-weight: 700;
+  border-bottom: 2px solid var(--color-turmeric);
+  transition: background-color 0.3s, color 0.3s;
+}
+.hotspot:hover .hotspot-dot,
+.hotspot:focus-visible .hotspot-dot { transform: scale(1.5); }
+.hotspot:hover .hotspot-label,
+.hotspot:focus-visible .hotspot-label { background: var(--color-turmeric); color: #10163a; }
+@keyframes hotspot-pulse {
+  0% { transform: scale(0.45); opacity: 1; }
+  100% { transform: scale(1.8); opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+/* vendor fish tiles drift gently up and down once they have settled */
+.float-tile { animation: tile-float 5.5s ease-in-out infinite; }
+@keyframes tile-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+/* cane-weave texture for the basket drawer: solid colours only */
+.woven {
+  background-color: #8a5524;
+  background-image:
+    repeating-linear-gradient(45deg, #b5803f 0 6px, #8a5524 6px 12px),
+    repeating-linear-gradient(-45deg, #6b3f17 0 6px, #8a5524 6px 12px);
+  background-blend-mode: overlay;
+}
+.woven-top { box-shadow: 0 -8px 0 0 #8a5524, 0 -14px 0 0 #b5803f; }

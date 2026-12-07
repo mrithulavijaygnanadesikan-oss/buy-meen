@@ -1,0 +1,185 @@
+[
+  {
+    "id": "valliammal",
+    "tamilName": "வள்ளியம்மாள்",
+    "englishName": "Valliammal",
+    "portrait": "/sellers/valliammal.webp",
+    "portraitNote": "Your photo, AI-upscaled (dry-fish seller)",
+    "years": 32,
+    "speciality": {
+      "ta": "பெரிய கடல் மீன்",
+      "en": "Big sea fish"
+    },
+    "tagline": {
+      "ta": "காலையில் வந்த மீன், மதியம் உங்கள் சமையலறையில்.",
+      "en": "Landed at dawn, in your kitchen by noon."
+    },
+    "stallColor": "#2f5aa8",
+    "hotspot": {
+      "x": 27.8,
+      "y": 83.4
+    },
+    "fishIds": [
+      "vanjaram",
+      "vavval",
+      "paarai"
+    ]
+  },
+  {
+    "id": "kannagi",
+    "tamilName": "கண்ணகி",
+    "englishName": "Kannagi",
+    "portrait": "/sellers/kannagi.webp",
+    "portraitNote": "Your photo, AI-upscaled (smiling seller with prawns)",
+    "years": 21,
+    "speciality": {
+      "ta": "இறால், நண்டு, கணவாய்",
+      "en": "Prawns, crabs & squid"
+    },
+    "tagline": {
+      "ta": "இறாலும் நண்டும் இன்னும் துள்ளிக்கொண்டிருக்கின்றன!",
+      "en": "The prawns and crabs are still jumping!"
+    },
+    "stallColor": "#d4572f",
+    "hotspot": {
+      "x": 66.8,
+      "y": 89
+    },
+    "fishIds": [
+      "eral",
+      "nandu",
+      "kanavai"
+    ]
+  },
+  {
+    "id": "muniyamma",
+    "tamilName": "முனியம்மா",
+    "englishName": "Muniyamma",
+    "portrait": "/sellers/muniyamma.webp",
+    "portraitNote": "Your photo, AI-upscaled (elderly seller, small fish)",
+    "years": 40,
+    "speciality": {
+      "ta": "சின்ன மீன்",
+      "en": "Small fish"
+    },
+    "tagline": {
+      "ta": "சின்ன மீன், பெரிய ருசி.",
+      "en": "Small fish, big taste."
+    },
+    "stallColor": "#3f7d3a",
+    "hotspot": {
+      "x": 34.8,
+      "y": 67.3
+    },
+    "fishIds": [
+      "nethili",
+      "mathi",
+      "ayila"
+    ]
+  },
+  {
+    "id": "selvi",
+    "tamilName": "செல்வி",
+    "englishName": "Selvi",
+    "portrait": "/sellers/selvi.webp",
+    "portraitNote": "Your photo, AI-upscaled (seller on the boat, blue saree)",
+    "years": 15,
+    "speciality": {
+      "ta": "உயர்தர மீன்",
+      "en": "Premium catch"
+    },
+    "tagline": {
+      "ta": "பண்டிகை சமையலுக்கு சிறந்த மீன்.",
+      "en": "The finest fish for festive cooking."
+    },
+    "stallColor": "#b32d3a",
+    "hotspot": {
+      "x": 50.8,
+      "y": 81.2
+    },
+    "fishIds": [
+      "sheela",
+      "sankara",
+      "koduva",
+      "kalava"
+    ]
+  },
+  {
+    "id": "thaiyal",
+    "tamilName": "தையல்",
+    "englishName": "Thaiyal",
+    "portrait": "/sellers/thaiyal.webp",
+    "portraitNote": "Your photo, AI-upscaled (seller in teal saree)",
+    "years": 27,
+    "speciality": {
+      "ta": "தினசரி மீன், நியாய விலை",
+      "en": "Everyday fish, fair price"
+    },
+    "tagline": {
+      "ta": "தினமும் சாப்பிட, எல்லோருக்கும் ஏற்ற விலை.",
+      "en": "Fish for every day, priced for everyone."
+    },
+    "stallColor": "#e2a020",
+    "hotspot": {
+      "x": 69.5,
+      "y": 76.2
+    },
+    "fishIds": [
+      "vaalai",
+      "thirukkai",
+      "keluthi"
+    ]
+  },
+  {
+    "id": "arumugam",
+    "tamilName": "ஆறுமுகம்",
+    "englishName": "Arumugam",
+    "portrait": "/sellers/arumugam.webp",
+    "portraitNote": "Your photo, AI-upscaled (man in white veshti)",
+    "years": 35,
+    "speciality": {
+      "ta": "ஆற்று மீன், சுறா, சூரை",
+      "en": "River fish, shark & tuna"
+    },
+    "tagline": {
+      "ta": "என் கையால் வெட்டிய மீன், உங்கள் சுவைக்கு.",
+      "en": "Cut by my own hand, for your table."
+    },
+    "stallColor": "#2c6e8f",
+    "hotspot": {
+      "x": 57.7,
+      "y": 50.6
+    },
+    "fishIds": [
+      "kendai",
+      "sura",
+      "soorai"
+    ]
+  },
+  {
+    "id": "pappathi",
+    "tamilName": "பாப்பாத்தி",
+    "englishName": "Pappathi",
+    "portrait": "/sellers/pappathi.webp",
+    "portraitNote": "Your photo, AI-upscaled (dried-fish seller, red saree)",
+    "years": 45,
+    "speciality": {
+      "ta": "கருவாடு",
+      "en": "Dried fish (karuvadu)"
+    },
+    "tagline": {
+      "ta": "வெயிலில் காய்ந்த கருவாடு, ஆண்டு முழுவதும் சுவை.",
+      "en": "Sun-dried karuvadu, flavour all year round."
+    },
+    "stallColor": "#8e3b8a",
+    "hotspot": {
+      "x": 45.2,
+      "y": 56.7
+    },
+    "fishIds": [
+      "nethili",
+      "vaalai",
+      "mathi"
+    ]
+  }
+]

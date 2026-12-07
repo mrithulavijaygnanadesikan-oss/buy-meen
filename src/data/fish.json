@@ -1,0 +1,659 @@
+[
+  {
+    "id": "vanjaram",
+    "tamilName": "Vanjaram",
+    "tamilScript": "வஞ்சிரம்",
+    "englishName": "Seer fish / King mackerel",
+    "scientificName": "Scomberomorus commerson",
+    "pricePerKg": 1200,
+    "image": "/fish/vanjaram.webp",
+    "sellerIds": [
+      "valliammal"
+    ],
+    "tag": "sea",
+    "cookingTip": {
+      "ta": "வறுவல் – மஞ்சள், மிளகாய் தடவி தோசைக்கல்லில்.",
+      "en": "Tawa fry – rub with turmeric and chilli, shallow fry."
+    },
+    "health": {
+      "calories": 112,
+      "protein": 21.5,
+      "fat": 2.4,
+      "omega3": 0.5,
+      "nutrients": [
+        "Vitamin D",
+        "B12",
+        "Selenium",
+        "Niacin"
+      ],
+      "benefits": [
+        "Lean, high-quality protein",
+        "Supports heart health",
+        "Rich in selenium"
+      ],
+      "caution": "Large predatory fish – moderate mercury. Pregnant women and young children: limit to once a week."
+    }
+  },
+  {
+    "id": "vavval",
+    "tamilName": "Vavval",
+    "tamilScript": "வவ்வால்",
+    "englishName": "Pomfret",
+    "scientificName": "Pampus argenteus",
+    "pricePerKg": 900,
+    "image": "/fish/vavval.webp",
+    "sellerIds": [
+      "valliammal"
+    ],
+    "tag": "sea",
+    "cookingTip": {
+      "ta": "முழு மீன் பொரியல் அல்லது குழம்பு.",
+      "en": "Fry whole, or simmer in a light kuzhambu."
+    },
+    "health": {
+      "calories": 96,
+      "protein": 18.5,
+      "fat": 2.5,
+      "omega3": 0.4,
+      "nutrients": [
+        "Vitamin B12",
+        "Phosphorus",
+        "Iodine"
+      ],
+      "benefits": [
+        "Soft, easy to digest",
+        "Good for children and elders",
+        "Low in fat"
+      ],
+      "caution": "Generally low mercury. Fine for most diets."
+    }
+  },
+  {
+    "id": "sankara",
+    "tamilName": "Sankara",
+    "tamilScript": "சங்கரா",
+    "englishName": "Red snapper",
+    "scientificName": "Lutjanus spp.",
+    "pricePerKg": 550,
+    "image": "/fish/sankara.webp",
+    "sellerIds": [
+      "selvi"
+    ],
+    "tag": "sea",
+    "cookingTip": {
+      "ta": "புளி குழம்பு – மண் சட்டியில் சிறந்தது.",
+      "en": "Tamarind kuzhambu, best in a clay pot."
+    },
+    "health": {
+      "calories": 100,
+      "protein": 20.5,
+      "fat": 1.3,
+      "omega3": 0.3,
+      "nutrients": [
+        "Selenium",
+        "Potassium",
+        "Vitamin A"
+      ],
+      "benefits": [
+        "Very lean protein",
+        "Supports thyroid via selenium",
+        "Good for weight control"
+      ],
+      "caution": "Moderate mercury in very large fish – prefer medium sizes."
+    }
+  },
+  {
+    "id": "koduva",
+    "tamilName": "Koduva",
+    "tamilScript": "கொடுவா",
+    "englishName": "Asian seabass / Barramundi",
+    "scientificName": "Lates calcarifer",
+    "pricePerKg": 700,
+    "image": "/fish/koduva.webp",
+    "sellerIds": [
+      "selvi"
+    ],
+    "tag": "sea",
+    "cookingTip": {
+      "ta": "வாழை இலையில் சுட்ட மீன்.",
+      "en": "Grill wrapped in banana leaf with green masala."
+    },
+    "health": {
+      "calories": 97,
+      "protein": 19.5,
+      "fat": 1.8,
+      "omega3": 0.3,
+      "nutrients": [
+        "Vitamin D",
+        "B12",
+        "Phosphorus"
+      ],
+      "benefits": [
+        "Mild taste – good first fish for kids",
+        "Lean protein",
+        "Supports bones"
+      ],
+      "caution": "Low–moderate mercury. Fine for most diets."
+    }
+  },
+  {
+    "id": "kalava",
+    "tamilName": "Kalava",
+    "tamilScript": "கலவா",
+    "englishName": "Grouper",
+    "scientificName": "Epinephelus spp.",
+    "pricePerKg": 650,
+    "image": "/fish/kalava.webp",
+    "sellerIds": [
+      "selvi"
+    ],
+    "tag": "sea",
+    "cookingTip": {
+      "ta": "மிளகு வறுவல் அல்லது குழம்பு.",
+      "en": "Pepper fry or a thick kuzhambu."
+    },
+    "health": {
+      "calories": 92,
+      "protein": 19.4,
+      "fat": 1,
+      "omega3": 0.25,
+      "nutrients": [
+        "Selenium",
+        "Potassium",
+        "B6"
+      ],
+      "benefits": [
+        "Very low fat",
+        "Firm, filling protein",
+        "Good for muscle repair"
+      ],
+      "caution": "Large groupers can carry more mercury – limit if pregnant."
+    }
+  },
+  {
+    "id": "sheela",
+    "tamilName": "Sheela",
+    "tamilScript": "சீலா",
+    "englishName": "Barracuda",
+    "scientificName": "Sphyraena spp.",
+    "pricePerKg": 450,
+    "image": "/fish/sheela.webp",
+    "sellerIds": [
+      "selvi"
+    ],
+    "tag": "sea",
+    "cookingTip": {
+      "ta": "துண்டு வறுவல் – மிகவும் சுவையானது.",
+      "en": "Steak-cut fry; holds shape well."
+    },
+    "health": {
+      "calories": 110,
+      "protein": 21,
+      "fat": 2.5,
+      "omega3": 0.4,
+      "nutrients": [
+        "Vitamin B12",
+        "Selenium",
+        "Niacin"
+      ],
+      "benefits": [
+        "High protein",
+        "Supports energy metabolism",
+        "Few small bones"
+      ],
+      "caution": "Predatory fish – moderate mercury. Buy only very fresh."
+    }
+  },
+  {
+    "id": "paarai",
+    "tamilName": "Paarai",
+    "tamilScript": "பாறை",
+    "englishName": "Trevally",
+    "scientificName": "Caranx spp.",
+    "pricePerKg": 420,
+    "image": "/fish/paarai.webp",
+    "sellerIds": [
+      "valliammal"
+    ],
+    "tag": "sea",
+    "cookingTip": {
+      "ta": "காரமான குழம்பு.",
+      "en": "Spicy Chettinad-style curry."
+    },
+    "health": {
+      "calories": 105,
+      "protein": 21,
+      "fat": 2,
+      "omega3": 0.4,
+      "nutrients": [
+        "Vitamin D",
+        "Selenium",
+        "Phosphorus"
+      ],
+      "benefits": [
+        "Affordable lean protein",
+        "Heart-friendly fats",
+        "Supports bones"
+      ],
+      "caution": "Moderate mercury in large fish."
+    }
+  },
+  {
+    "id": "soorai",
+    "tamilName": "Soorai",
+    "tamilScript": "சூரை",
+    "englishName": "Tuna",
+    "scientificName": "Katsuwonus pelamis",
+    "pricePerKg": 350,
+    "image": "/fish/soorai.webp",
+    "sellerIds": [
+      "arumugam"
+    ],
+    "tag": "sea",
+    "cookingTip": {
+      "ta": "சூரை புட்டு அல்லது மசாலா.",
+      "en": "Tuna puttu (crumbled stir-fry) or masala."
+    },
+    "health": {
+      "calories": 103,
+      "protein": 22,
+      "fat": 1,
+      "omega3": 0.3,
+      "nutrients": [
+        "Vitamin D",
+        "B12",
+        "Selenium",
+        "Iron"
+      ],
+      "benefits": [
+        "Very high protein",
+        "Good iron source",
+        "Great for active people"
+      ],
+      "caution": "Tuna carries mercury – pregnant women and children: small portions, not daily."
+    }
+  },
+  {
+    "id": "sura",
+    "tamilName": "Sura",
+    "tamilScript": "சுறா",
+    "englishName": "Shark (milk shark)",
+    "scientificName": "Rhizoprionodon acutus",
+    "pricePerKg": 450,
+    "image": "/fish/sura.webp",
+    "sellerIds": [
+      "arumugam"
+    ],
+    "tag": "sea",
+    "cookingTip": {
+      "ta": "சுறா புட்டு – பாரம்பரிய உணவு.",
+      "en": "Sura puttu – the classic Tamil shark stir-fry."
+    },
+    "health": {
+      "calories": 130,
+      "protein": 21,
+      "fat": 4.5,
+      "omega3": 0.8,
+      "nutrients": [
+        "Vitamin A",
+        "B12",
+        "Iron"
+      ],
+      "benefits": [
+        "Traditionally given to new mothers",
+        "Rich in protein",
+        "Boneless meat"
+      ],
+      "caution": "Shark is high in mercury. Pregnant women and young children should avoid; others eat occasionally."
+    }
+  },
+  {
+    "id": "thirukkai",
+    "tamilName": "Thirukkai",
+    "tamilScript": "திருக்கை",
+    "englishName": "Stingray",
+    "scientificName": "Pateobatis spp.",
+    "pricePerKg": 350,
+    "image": "/fish/thirukkai.webp",
+    "sellerIds": [
+      "thaiyal"
+    ],
+    "tag": "sea",
+    "cookingTip": {
+      "ta": "திருக்கை புட்டு அல்லது புளிக்குழம்பு.",
+      "en": "Puttu or tangy tamarind curry."
+    },
+    "health": {
+      "calories": 95,
+      "protein": 20,
+      "fat": 1,
+      "omega3": 0.2,
+      "nutrients": [
+        "Iron",
+        "Zinc",
+        "B12"
+      ],
+      "benefits": [
+        "Very lean",
+        "Cartilage, no small bones",
+        "Budget protein"
+      ],
+      "caution": "Moderate mercury. Wash well – strong smell if not fresh."
+    }
+  },
+  {
+    "id": "vaalai",
+    "tamilName": "Vaalai",
+    "tamilScript": "வாளை",
+    "englishName": "Ribbonfish / Cutlassfish",
+    "scientificName": "Trichiurus lepturus",
+    "pricePerKg": 300,
+    "image": "/fish/vaalai.webp",
+    "sellerIds": [
+      "thaiyal",
+      "pappathi"
+    ],
+    "tag": "sea",
+    "cookingTip": {
+      "ta": "மொறு மொறு வறுவல்.",
+      "en": "Cut in pieces and fry crisp."
+    },
+    "health": {
+      "calories": 120,
+      "protein": 18,
+      "fat": 5,
+      "omega3": 1,
+      "nutrients": [
+        "Omega-3",
+        "Vitamin D",
+        "Iodine"
+      ],
+      "benefits": [
+        "Good omega-3 for its price",
+        "Supports brain health",
+        "Rich in iodine"
+      ],
+      "caution": "Low mercury. Many fine bones – careful with children."
+    }
+  },
+  {
+    "id": "ayila",
+    "tamilName": "Ayila",
+    "tamilScript": "அயிலை",
+    "englishName": "Indian mackerel",
+    "scientificName": "Rastrelliger kanagurta",
+    "pricePerKg": 250,
+    "image": "/fish/ayila.webp",
+    "sellerIds": [
+      "muniyamma"
+    ],
+    "tag": "sea",
+    "cookingTip": {
+      "ta": "அயிலை குழம்பு அல்லது வறுவல்.",
+      "en": "Mackerel kuzhambu or masala fry."
+    },
+    "health": {
+      "calories": 160,
+      "protein": 19,
+      "fat": 9,
+      "omega3": 2,
+      "nutrients": [
+        "Omega-3 (EPA/DHA)",
+        "Vitamin D",
+        "B12",
+        "Selenium"
+      ],
+      "benefits": [
+        "One of the richest omega-3 sources",
+        "Supports heart and brain",
+        "Helps lower triglycerides"
+      ],
+      "caution": "Low mercury. Must be very fresh (histamine risk if kept warm)."
+    }
+  },
+  {
+    "id": "nethili",
+    "tamilName": "Nethili",
+    "tamilScript": "நெத்திலி",
+    "englishName": "Anchovy",
+    "scientificName": "Stolephorus spp.",
+    "pricePerKg": 250,
+    "image": "/fish/nethili.webp",
+    "sellerIds": [
+      "muniyamma",
+      "pappathi"
+    ],
+    "tag": "sea",
+    "cookingTip": {
+      "ta": "நெத்திலி வறுவல் – முழுதாக சாப்பிடலாம்.",
+      "en": "Fry whole – eat bones and all."
+    },
+    "health": {
+      "calories": 130,
+      "protein": 20,
+      "fat": 4.8,
+      "omega3": 1.4,
+      "nutrients": [
+        "Calcium",
+        "Omega-3",
+        "Iron",
+        "Vitamin D"
+      ],
+      "benefits": [
+        "Calcium when eaten whole",
+        "Very low mercury",
+        "Great for growing children"
+      ],
+      "caution": "Low mercury. Salted/dried versions are high in sodium."
+    }
+  },
+  {
+    "id": "mathi",
+    "tamilName": "Mathi",
+    "tamilScript": "மத்தி",
+    "englishName": "Sardine",
+    "scientificName": "Sardinella longiceps",
+    "pricePerKg": 180,
+    "image": "/fish/mathi.webp",
+    "sellerIds": [
+      "muniyamma",
+      "pappathi"
+    ],
+    "tag": "sea",
+    "cookingTip": {
+      "ta": "மத்தி குழம்பு – மிளகு, புளி.",
+      "en": "Pepper-tamarind sardine curry."
+    },
+    "health": {
+      "calories": 190,
+      "protein": 19,
+      "fat": 10,
+      "omega3": 2.5,
+      "nutrients": [
+        "Omega-3",
+        "Vitamin D",
+        "Calcium",
+        "B12"
+      ],
+      "benefits": [
+        "Highest omega-3 per rupee",
+        "Supports heart, brain and joints",
+        "Bone-strengthening calcium"
+      ],
+      "caution": "Low mercury. Oily – cook the same day."
+    }
+  },
+  {
+    "id": "keluthi",
+    "tamilName": "Keluthi",
+    "tamilScript": "கெளுத்தி",
+    "englishName": "Catfish",
+    "scientificName": "Arius spp.",
+    "pricePerKg": 300,
+    "image": "/fish/keluthi.webp",
+    "sellerIds": [
+      "thaiyal"
+    ],
+    "tag": "sea",
+    "cookingTip": {
+      "ta": "கெளுத்தி குழம்பு – கிராமத்து சுவை.",
+      "en": "Village-style catfish curry."
+    },
+    "health": {
+      "calories": 105,
+      "protein": 17,
+      "fat": 4,
+      "omega3": 0.3,
+      "nutrients": [
+        "Vitamin B12",
+        "Phosphorus",
+        "Vitamin D"
+      ],
+      "benefits": [
+        "Soft, rich flesh",
+        "Good B12 source",
+        "Budget protein"
+      ],
+      "caution": "Low mercury. Remove skin and spines before cooking."
+    }
+  },
+  {
+    "id": "kendai",
+    "tamilName": "Kendai",
+    "tamilScript": "கெண்டை",
+    "englishName": "Carp / Rohu",
+    "scientificName": "Labeo rohita",
+    "pricePerKg": 220,
+    "image": "/fish/kendai.webp",
+    "sellerIds": [
+      "arumugam"
+    ],
+    "tag": "freshwater",
+    "cookingTip": {
+      "ta": "ஏரி மீன் குழம்பு.",
+      "en": "Lake-fish curry with plenty of shallots."
+    },
+    "health": {
+      "calories": 97,
+      "protein": 17,
+      "fat": 2.5,
+      "omega3": 0.2,
+      "nutrients": [
+        "Vitamin A",
+        "Iron",
+        "Phosphorus"
+      ],
+      "benefits": [
+        "Affordable everyday protein",
+        "Low fat",
+        "Mild flavour"
+      ],
+      "caution": "Low mercury. Many bones – take care with children."
+    }
+  },
+  {
+    "id": "eral",
+    "tamilName": "Eral",
+    "tamilScript": "இறால்",
+    "englishName": "Prawn",
+    "scientificName": "Penaeus indicus",
+    "pricePerKg": 600,
+    "image": "/fish/eral.webp",
+    "sellerIds": [
+      "kannagi"
+    ],
+    "tag": "shellfish",
+    "cookingTip": {
+      "ta": "இறால் தொக்கு அல்லது மசாலா.",
+      "en": "Prawn thokku or pepper masala."
+    },
+    "health": {
+      "calories": 90,
+      "protein": 20,
+      "fat": 0.8,
+      "omega3": 0.3,
+      "nutrients": [
+        "Iodine",
+        "Selenium",
+        "B12",
+        "Zinc"
+      ],
+      "benefits": [
+        "Very lean protein",
+        "Rich in iodine",
+        "Contains astaxanthin (antioxidant)"
+      ],
+      "caution": "Shellfish allergy risk. Higher in dietary cholesterol."
+    }
+  },
+  {
+    "id": "nandu",
+    "tamilName": "Nandu",
+    "tamilScript": "நண்டு",
+    "englishName": "Crab (blue swimmer)",
+    "scientificName": "Portunus pelagicus",
+    "pricePerKg": 600,
+    "image": "/fish/nandu.webp",
+    "sellerIds": [
+      "kannagi"
+    ],
+    "tag": "shellfish",
+    "cookingTip": {
+      "ta": "நண்டு ரசம் – சளிக்கு நல்லது.",
+      "en": "Nandu rasam – a classic for colds."
+    },
+    "health": {
+      "calories": 87,
+      "protein": 18,
+      "fat": 1.1,
+      "omega3": 0.3,
+      "nutrients": [
+        "Zinc",
+        "Copper",
+        "B12",
+        "Selenium"
+      ],
+      "benefits": [
+        "Zinc supports immunity",
+        "Lean protein",
+        "Traditionally eaten for colds"
+      ],
+      "caution": "Shellfish allergy risk. Cook live or same-day only."
+    }
+  },
+  {
+    "id": "kanavai",
+    "tamilName": "Kanavai",
+    "tamilScript": "கணவாய்",
+    "englishName": "Squid",
+    "scientificName": "Uroteuthis duvaucelii",
+    "pricePerKg": 450,
+    "image": "/fish/kanavai.webp",
+    "sellerIds": [
+      "kannagi"
+    ],
+    "tag": "shellfish",
+    "cookingTip": {
+      "ta": "கணவாய் மிளகு வறுவல் – குறைந்த நேரம் வேகவைக்கவும்.",
+      "en": "Quick pepper fry – cook briefly or it turns rubbery."
+    },
+    "health": {
+      "calories": 92,
+      "protein": 15.6,
+      "fat": 1.4,
+      "omega3": 0.5,
+      "nutrients": [
+        "Copper",
+        "B12",
+        "Selenium",
+        "Phosphorus"
+      ],
+      "benefits": [
+        "Low fat protein",
+        "Copper helps iron absorption",
+        "Low mercury"
+      ],
+      "caution": "Mollusc allergy risk. Higher in dietary cholesterol."
+    }
+  }
+]

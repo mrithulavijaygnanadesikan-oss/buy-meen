@@ -1,0 +1,29 @@
+{
+  "fish": {
+    "vavval": { "file": "Your own photo of a silver pomfret", "lic": "Provided by the project owner", "author": "Project owner", "page": "" },
+    "vanjaram": { "file": "Scomberomorus commerson (USNM-408897).jpg", "lic": "Public domain", "author": "U.S. Food and Drug Administration", "page": "https://commons.wikimedia.org/wiki/File:Scomberomorus_commerson_(USNM-408897).jpg" },
+    "sankara": { "file": "Lutjanus argentimaculatus JNC2123 New Caledonia.JPG", "lic": "CC BY-SA 4.0", "author": "Jean-Lou Justine", "page": "https://commons.wikimedia.org/wiki/File:Lutjanus_argentimaculatus_JNC2123_New_Caledonia.JPG" },
+    "koduva": { "file": "Lates calcarifer (Barramundi).jpg", "lic": "CC BY-SA 4.0", "author": "Salil Kumar Mukherjee", "page": "https://commons.wikimedia.org/wiki/File:Lates_calcarifer_(Barramundi).jpg" },
+    "kalava": { "file": "Epinephelus polylepis by Fahad.png", "lic": "CC0", "author": "The Great Mule of Eupatoria", "page": "https://commons.wikimedia.org/wiki/File:Epinephelus_polylepis_by_Fahad.png" },
+    "sheela": { "file": "Sphyraenidae - Sphyraena barracuda (Great barracuda).JPG", "lic": "CC BY-SA 4.0", "author": "Hectonichus", "page": "https://commons.wikimedia.org/wiki/File:Sphyraenidae_-_Sphyraena_barracuda_(Great_barracuda).JPG" },
+    "paarai": { "file": "Caranx sexfasciatus in Aceh.jpg", "lic": "CC BY-SA 4.0", "author": "Si Gam", "page": "https://commons.wikimedia.org/wiki/File:Caranx_sexfasciatus_in_Aceh.jpg" },
+    "soorai": { "file": "Katsuwonus pelamis juvenile (USNM-403110).jpg", "lic": "Public domain", "author": "U.S. Food and Drug Administration", "page": "https://commons.wikimedia.org/wiki/File:Katsuwonus_pelamis_juvenile_(USNM-403110).jpg" },
+    "sura": { "file": "Milk Shark Rhizoprionodon acutus IMG 20231020 08.jpg", "lic": "CC BY-SA 4.0", "author": "Dr. Raju Kasambe", "page": "https://commons.wikimedia.org/wiki/File:Milk_Shark_Rhizoprionodon_acutus_IMG_20231020_08.jpg" },
+    "thirukkai": { "file": "Stingray with Stinger.png", "lic": "CC0", "author": "rayjo", "page": "https://commons.wikimedia.org/wiki/File:Stingray_with_Stinger.png" },
+    "vaalai": { "file": "Trichiurus lepturus at Cox's Bazar beach.jpg", "lic": "CC BY 4.0", "author": "Rht bd", "page": "https://commons.wikimedia.org/wiki/File:Trichiurus_lepturus_at_Cox%27s_Bazar_beach.jpg" },
+    "ayila": { "file": "Rastrelliger kanagurta JNC2855.JPG", "lic": "CC BY-SA 4.0", "author": "Jean-Lou Justine", "page": "https://commons.wikimedia.org/wiki/File:Rastrelliger_kanagurta_JNC2855.JPG" },
+    "nethili": { "file": "Engraulis encrasicolus Portugal.jpg", "lic": "CC BY 4.0", "author": "duarte", "page": "https://commons.wikimedia.org/wiki/File:Engraulis_encrasicolus_Portugal.jpg" },
+    "mathi": { "file": "Sardina pilchardus, arrainak.eus.png", "lic": "CC BY-SA 4.0", "author": "Ebachiller", "page": "https://commons.wikimedia.org/wiki/File:Sardina_pilchardus,_arrainak.eus.png" },
+    "keluthi": { "file": "Clarias aff. batrachus (10.3897-BDJ.11.e100337) Figure 19.jpg", "lic": "CC BY 4.0", "author": "Aqmal-Naser et al. (2023)", "page": "https://commons.wikimedia.org/wiki/File:Clarias_aff._batrachus_(10.3897-BDJ.11.e100337)_Figure_19.jpg" },
+    "kendai": { "file": "Labeo rohita.JPG", "lic": "CC BY-SA 4.0", "author": "Khalid Mahmood", "page": "https://commons.wikimedia.org/wiki/File:Labeo_rohita.JPG" },
+    "eral": { "file": "Penaeus monodon.jpg", "lic": "CC BY-SA 3.0", "author": "Wikimedia Commons contributor", "page": "https://commons.wikimedia.org/wiki/File:Penaeus_monodon.jpg" },
+    "nandu": { "file": "Portunus pelagicus male.jpg", "lic": "CC BY-SA 3.0", "author": "Wikimedia Commons contributor", "page": "https://commons.wikimedia.org/wiki/File:Portunus_pelagicus_male.jpg" },
+    "kanavai": { "file": "Arrow squid.jpg", "lic": "Public domain", "author": "User Hadal (English Wikipedia)", "page": "https://commons.wikimedia.org/wiki/File:Arrow_squid.jpg" }
+  },
+  "masala": {
+    "curry-leaves": { "file": "Murraya koenigii leaves - curry leaves.jpg", "lic": "CC BY 2.0 DE", "author": "Sonja Pauen (Stanhopea)", "page": "https://commons.wikimedia.org/wiki/File:Murraya_koenigii_leaves_-_curry_leaves.jpg" },
+    "red-chilli": { "file": "Capsicum annuum-Red Chilli Pepper 01.jpg", "lic": "CC BY-SA 4.0", "author": "Sabina Bajracharya", "page": "https://commons.wikimedia.org/wiki/File:Capsicum_annuum-Red_Chilli_Pepper_01.jpg" },
+    "shallots": { "file": "Shallots-Whole.jpg", "lic": "CC BY-SA 3.0", "author": "Evan-Amos", "page": "https://commons.wikimedia.org/wiki/File:Shallots-Whole.jpg" },
+    "lime": { "file": "Lime-Whole-Split.jpg", "lic": "CC0", "author": "Evan-Amos", "page": "https://commons.wikimedia.org/wiki/File:Lime-Whole-Split.jpg" }
+  }
+}
