@@ -1,3 +1,4 @@
+import { asset } from '../../lib/asset'
 import { Reveal } from '../../components/Reveal'
 import { useUI } from '../../store/ui'
 
@@ -19,7 +20,7 @@ export function ShoreScene() {
         <div className="shore-pan relative shrink-0" style={{ width: 'max(100vw, calc(100svh * 0.797))' }}>
           <img
             className="shore-img block w-full"
-            src="/photos/shore-boats.webp"
+            src={asset('/photos/shore-boats.webp')}
             width={736}
             height={923}
             alt="Fishermen mending nets among hundreds of brightly painted boats docked together"

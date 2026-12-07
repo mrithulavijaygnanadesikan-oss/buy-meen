@@ -1,8 +1,9 @@
+import { asset } from '../../lib/asset'
 import type { RefObject } from 'react'
 import { WaterPhoto, type WaterPhotoHandle } from '../../components/WaterPhoto'
 
 // Horizon sits at 27.5% down the photo. Water below it ripples gently.
-export const SEA_PHOTO = { src: '/photos/sea-boats.webp', horizon: 0.275, focusY: 0.12 }
+export const SEA_PHOTO = { src: asset('/photos/sea-boats.webp'), horizon: 0.275, focusY: 0.12 }
 
 export function SeaScene({ water }: { water: RefObject<WaterPhotoHandle> }) {
   return (

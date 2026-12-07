@@ -1,3 +1,4 @@
+import { asset } from '../../lib/asset'
 import { Reveal } from '../../components/Reveal'
 import { useUI } from '../../store/ui'
 
@@ -17,7 +18,7 @@ export function CarryScene() {
       <img
         className="carry-img absolute inset-0 h-full w-full object-cover"
         style={{ objectPosition: '50% 30%' }}
-        src="/photos/beach-crab-carriers.webp"
+        src={asset('/photos/beach-crab-carriers.webp')}
         width={1079}
         height={1037}
         alt="Three fisherwomen carrying steel basins piled with blue crabs on their heads, boats behind them on the sand"

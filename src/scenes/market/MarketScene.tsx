@@ -1,3 +1,4 @@
+import { asset } from '../../lib/asset'
 import { sellers, type Seller } from '../../data'
 import { useUI } from '../../store/ui'
 import { focusHotspot, zoomIntoHotspot } from './market.timeline'
@@ -13,7 +14,7 @@ export function MarketScene({ onOpenSeller }: { onOpenSeller: (s: Seller) => voi
           <div className="market-pan relative shrink-0" style={{ width: 'max(100vw, calc(100svh * 0.8))' }}>
             <img
               className="block w-full"
-              src="/photos/market-lane.webp"
+              src={asset('/photos/market-lane.webp')}
               width={719}
               height={899}
               alt="Looking down a crowded fish market lane: women in saris selling fish from orange and blue crates"

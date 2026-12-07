@@ -1,3 +1,4 @@
+import { asset } from '../lib/asset'
 import sellersJson from './sellers.json'
 import fishJson from './fish.json'
 
@@ -53,8 +54,8 @@ export type Fish = {
   }
 }
 
-export const sellers = sellersJson as Seller[]
-export const fish = fishJson as Fish[]
+export const sellers = (sellersJson as Seller[]).map((s) => ({ ...s, portrait: s.portrait && asset(s.portrait) }))
+export const fish = (fishJson as Fish[]).map((f) => ({ ...f, image: asset(f.image) }))
 export const fishById = Object.fromEntries(fish.map((f) => [f.id, f])) as Record<string, Fish>
 
 import masalaJson from './masala.json'
@@ -77,5 +78,5 @@ export type Masala = {
   /** small gold label on the card, e.g. "Marina special" */
   badge?: string
 }
-export const masala = masalaJson as Masala[]
+export const masala = (masalaJson as Masala[]).map((m) => ({ ...m, image: m.image && asset(m.image) }))
 export const masalaById = Object.fromEntries(masala.map((m) => [m.id, m])) as Record<string, Masala>

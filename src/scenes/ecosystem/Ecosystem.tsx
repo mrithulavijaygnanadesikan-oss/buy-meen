@@ -1,3 +1,4 @@
+import { asset } from '../../lib/asset'
 import { useLayoutEffect, useRef } from 'react'
 import { KolamRule } from '../../components/Ornament'
 import { useUI } from '../../store/ui'
@@ -16,31 +17,31 @@ const placards: Placard[] = [
     id: 'net',
     title: { ta: 'வலை பின்னல்', en: 'Making the net' },
     note: { ta: 'சூரியன் எழும் முன்பே ஆண்கள் வலையைப் பின்னிச் சரிசெய்கிறார்கள்.', en: 'Men mend the nets by hand before sunrise.' },
-    photo: { src: '/story/net-mending.webp', w: 1600, h: 2000, alt: 'A fisherman sits among floats and heaps of net, mending it by hand' },
+    photo: { src: asset('/story/net-mending.webp'), w: 1600, h: 2000, alt: 'A fisherman sits among floats and heaps of net, mending it by hand' },
   },
   {
     id: 'sea',
     title: { ta: 'கடலுக்குப் பயணம்', en: 'Going to sea' },
     note: { ta: 'கடலில் குழுவினர் வலை வீசி இழுக்கிறார்கள்.', en: 'Out at sea, the crew casts and hauls the net.' },
-    photo: { src: '/story/at-sea.webp', w: 1800, h: 1800, alt: 'Three fishermen haul a net over the side of a boat while gulls circle overhead' },
+    photo: { src: asset('/story/at-sea.webp'), w: 1800, h: 1800, alt: 'Three fishermen haul a net over the side of a boat while gulls circle overhead' },
   },
   {
     id: 'shore',
     title: { ta: 'படகு கரை சேர்தல்', en: 'Docking the boats' },
     note: { ta: 'விடியும்போது கடற்கரையே சேர்ந்து வலையை இழுக்கிறது.', en: 'At first light the whole beach pulls the net ashore.' },
-    photo: { src: '/story/hauling-ashore.webp', w: 2000, h: 1372, alt: 'A line of men pulls a long net across the sand while boats are docked along the shore' },
+    photo: { src: asset('/story/hauling-ashore.webp'), w: 2000, h: 1372, alt: 'A line of men pulls a long net across the sand while boats are docked along the shore' },
   },
   {
     id: 'carry',
     title: { ta: 'மீன் சுமந்து வருதல்', en: 'Carrying the catch' },
     note: { ta: 'மீன் தலைமேல் ஏறி மணலைக் கடந்து சந்தைக்குச் செல்கிறது.', en: 'The catch rides on heads up the sand to the market.' },
-    photo: { src: '/story/carrying-man.webp', w: 1600, h: 2248, alt: 'A fisherman carries a blue basket piled with tuna on his head along the shore' },
+    photo: { src: asset('/story/carrying-man.webp'), w: 1600, h: 2248, alt: 'A fisherman carries a blue basket piled with tuna on his head along the shore' },
   },
   {
     id: 'market',
     title: { ta: 'சந்தையில் பெண்கள்', en: 'Women sell, homes run' },
     note: { ta: 'பெண்கள் மீனை விற்கிறார்கள்; அவர்கள் வருமானம் வீடுகளை நடத்துகிறது.', en: 'Women sort, weigh and sell it; their income keeps homes running.' },
-    photo: { src: '/story/market-women.webp', w: 2000, h: 1333, alt: 'Women in colourful saris crowd around baskets of fresh fish at the market' },
+    photo: { src: asset('/story/market-women.webp'), w: 2000, h: 1333, alt: 'Women in colourful saris crowd around baskets of fresh fish at the market' },
   },
 ]
 

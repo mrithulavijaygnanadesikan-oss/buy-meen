@@ -1,3 +1,4 @@
+import { asset } from './asset'
 /**
  * Ambient sound, OFF by default.
  * - Waves are synthesised with WebAudio (filtered noise + slow swell), so no file is needed.
@@ -42,7 +43,7 @@ function build() {
   src.start()
   lfo.start()
 
-  chatter = new Audio('/audio/market-chatter.mp3')
+  chatter = new Audio(asset('/audio/market-chatter.mp3'))
   chatter.loop = true
   chatter.volume = 0.25
 }
